@@ -26,4 +26,4 @@ Most of my work lives in private repositories, for Antrovex and for clients whos
 
 #### Elsewhere
 
-[Website](https://www.mdyeasin.com) · [LinkedIn](https://www.linkedin.com/in/mdyeasin-arafat/) · [contact@mdyeasin.com](mailto:contact@mdyeasin.com)
+[Website](https://www.mdyeasin.com) · [LinkedIn](https://www.linkedin.com/in/mdyeasinarafat-dev/) · [contact@mdyeasin.com](mailto:contact@mdyeasin.com)
